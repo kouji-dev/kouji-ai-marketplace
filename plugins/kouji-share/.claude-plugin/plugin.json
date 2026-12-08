@@ -1,0 +1,20 @@
+{
+  "name": "kouji-share",
+  "version": "0.1.0",
+  "displayName": "Kouji Share",
+  "description": "Share a local static folder (docs, design mockups) over the internet through Cloudflare Tunnel, free: a quick public link or a private, email-gated URL behind Cloudflare Access.",
+  "author": {
+    "name": "Kouji",
+    "url": "https://github.com/kouji-dev"
+  },
+  "homepage": "https://github.com/kouji-dev/kouji-ai-marketplace/tree/main/plugins/kouji-share",
+  "repository": "https://github.com/kouji-dev/kouji-ai-marketplace",
+  "keywords": [
+    "share",
+    "cloudflare",
+    "tunnel",
+    "static",
+    "docs",
+    "zero-trust"
+  ]
+}
