@@ -7,7 +7,7 @@
   },
   "metadata": {
     "description": "Kouji's Claude plugins: the house rules for how we design and build, shared by every project.",
-    "version": "0.3.0"
+    "version": "0.4.0"
   },
   "allowCrossMarketplaceDependenciesOn": [
     "knowledge-work-plugins",
@@ -42,6 +42,21 @@
         "playwright",
         "voice-over",
         "hyperframes"
+      ],
+      "version": "0.1.0"
+    },
+    {
+      "name": "kouji-share",
+      "source": "./plugins/kouji-share",
+      "description": "Share a local static folder (docs, design mockups) over the internet through Cloudflare Tunnel, free: a quick public link or a private, email-gated URL behind Cloudflare Access.",
+      "category": "productivity",
+      "keywords": [
+        "share",
+        "cloudflare",
+        "tunnel",
+        "static",
+        "docs",
+        "zero-trust"
       ],
       "version": "0.1.0"
     }

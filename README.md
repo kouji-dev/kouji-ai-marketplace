@@ -7,6 +7,7 @@ skill here once and every project that uses the marketplace gets it at its next 
 | :- | :- |
 | [`kouji-design`](plugins/kouji-design) | Every design lives in the project's `design/` folder and runs both locally and on a Claude Design canvas: `.dc.html` pages, web components with their own CSS, Preact signals, no build step. Brings in Anthropic's `design`, `engineering` and `frontend-design` plugins. |
 | [`kouji-demo-making`](plugins/kouji-demo-making) | Spoken demo videos from YAML scripts: a terminal or a web page recorded for real, with captions, a voice and sound, composed into docs clips, daily showcases and launch films. |
+| [`kouji-share`](plugins/kouji-share) | Share a local docs or design folder over the internet through Cloudflare Tunnel, free: a quick public link or a private URL behind Cloudflare Access. |
 
 ## Install in Claude Code
 
@@ -19,6 +20,7 @@ Run these once, in any Claude Code session:
 /plugin marketplace add kouji-dev/kouji-ai-marketplace
 /plugin install kouji-design@kouji
 /plugin install kouji-demo-making@kouji   # optional: the demo videos pipeline, no dependencies
+/plugin install kouji-share@kouji         # optional: share a local static folder via Cloudflare Tunnel
 ```
 
 Installing `kouji-design` installs `design@knowledge-work-plugins`, `engineering@knowledge-work-plugins` and
